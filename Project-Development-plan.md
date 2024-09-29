@@ -1,5 +1,3 @@
-# KU Polls Project Plan 
-
 **Authors**: Phasit Ruangmak, Phantawat Lueangsiriwattana, Napoldej Passornratchakul, Sunthorn Kompita  
 **Revised**: 16 September 2024
 
