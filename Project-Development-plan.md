@@ -53,8 +53,7 @@ Each iteration begins on Monday and ends on Sunday.
 
 |   Week    | Major Work and Features |
 |:---------:|-------------------------|
-|     1     | Learn fundamentals of creating a web application using Django. |
-|           | Implement basic user roles: attendee, organizer, and admin. |
+|     1     | Implement basic user roles: attendee, organizer, and admin. |
 |           | Create event creation functionality for organizers, allowing them to add event details. |
 |           | Allow attendees to browse and register for events. |
 |           | Display a list of upcoming events and allow filtering by date and location. |
