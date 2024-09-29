@@ -131,4 +131,3 @@ The vision of **EventEase** is to provide a seamless experience for event organi
 | Milestone 3 | Second Beta release with 90% of core functionalities | 2 weeks |
 | Milestone 4 | Final release with all planned features and user profiles | 2 weeks |
 | Milestone 5 | Post-launch support and feature enhancements based on user feedback | 1 week |
-```
