@@ -5,13 +5,13 @@ Revised: 16 September 2024
 
 ## Statement of Work
 
-The project will produce a web application for conducting polls and surveys that satisfies 
+The project will produce a web application for organize events for event organizer and participants,
 the requirements as specified in [[Requirements]].  The application will be written in Python and runnable
 on Windows, Linux, or MacOS hosts containing the required software.
 
 ## Development Process
 
-Development will use an iterative process with 4 iterations. Each iteration has a length of one week starting on Monday and ending on Sunday.
+Development will use an iterative process with 4 iterations.
 
 ## Project Documents
 
