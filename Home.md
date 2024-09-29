@@ -6,4 +6,3 @@
 * [[User stories]]
 * [[Iteration plan]]
 * [[Mock up UI]]
-* [[Vision and Scope]] document
