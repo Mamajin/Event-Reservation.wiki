@@ -49,45 +49,46 @@ Each iteration begins on Monday and ends on Sunday.
 - The Visual Studio Code (VS Code) IDE is used for development and testing.
 - The Line mobile app is used for communication and coordination among team members.
 
-## Timeline
+### Timeline
 
 |   Week    | Major Work and Features |
 |:---------:|-------------------------|
 |     1     | Learn fundamentals of creating a web application using Django. |
-|           | Display a list of recent poll questions. |
-|           | Detail page for each poll question shows the question and available choices. |
-|           | Visitors can submit a vote, which is counted toward the total. |
-|           | Poll questions, responses, and vote counts are saved in a database. |
-|           | Add a UML class diagram of the domain model to the project wiki. |
-|     2     | Apply styling to the page using CSS. |
-|           | Separate sensitive configuration data from the source code. |
-|           | Each poll may have an end date for submitting a choice. |
-|           | Improve navigation to allow moving between pages without voting or using the browser's "back" button. |
-|           | Unit tests and code coverage are automatically run when new code is pushed to GitHub. |
-|     3     | Add authentication for voting. A visitor must log in to vote. |
-|           | An authenticated user can view and change their previous vote. |
-|           | Unauthenticated visitors can view polls and results, but cannot vote. |
-|     4     | Create data fixtures to initialize users and poll data. |
-|           | Ensure the application runs on different operating systems. |
+|           | Implement basic user roles: attendee, organizer, and admin. |
+|           | Create event creation functionality for organizers, allowing them to add event details. |
+|           | Allow attendees to browse and register for events. |
+|           | Display a list of upcoming events and allow filtering by date and location. |
+|     2     | Apply page styling using CSS and integrate a responsive design for all platforms. |
+|           | Separate sensitive configuration data from source code using environment variables. |
+|           | Implement sessions within events, where organizers can create sub-events with voting options. |
+|           | Integration of Google Forms and Google Sheets for managing registration and feedback. |
+|           | Begin writing unit tests for event management functionalities. |
+|     3     | Implement authentication and authorization features (login, register, and role-based access control). |
+|           | Attendees can view and manage their event registrations and feedback submissions. |
+|           | Organizers can manage event participants and see reports. |
+|           | Continue improving navigation between events and sub-events. |
+|     4     | Add data fixtures to initialize users, events, and sessions. |
+|           | Ensure the application is runnable on different operating systems (Windows, Mac, Linux). |
 |           | Create and test installation instructions. |
-|           | Review, document, and clean up all code. |
+|           | Review, refactor, and document all code. Ensure compliance with security standards. |
 
 ### Milestones
 
 | Iteration | Milestone |
 |:---------:|-----------|
-|     1     | Application displays a list of active poll questions and detailed pages with available choices. |
-|           | Visitors can submit a vote for a poll question. |
-|           | Application correctly tracks and displays total votes for each poll. |
-|           | Domain model is established and documented as a UML diagram in the wiki. |
-|     2     | Navigation allows accessing any page without using the browser's "back" button. |
-|           | Visitors can view poll results without voting. |
-|           | Sensitive configuration parameters are separated from the source code. |
-|     3     | Domain model includes users and votes linked to users, documented in the wiki. |
-|           | Username-password authentication works. |
-|           | Users are required to authenticate to vote. |
-|     4     | Application runs on all required platforms. |
-|           | Installation instructions include data for creating initial users and poll questions. |
+|     1     | Initial prototype that allows attendees to browse events, organizers to create events, and event details to be stored in the database. |
+|           | Role-based user system (attendee, organizer, admin) established. |
+|           | Event details are persistent across app restarts. |
+|           | Basic domain model for events and users is documented as a UML diagram in the wiki. |
+|     2     | Responsive design and styling applied to all pages. |
+|           | Event sessions and integration with Google Forms for registration are functional. |
+|           | Sensitive configuration parameters and secrets separated from source code. |
+|     3     | Authentication and authorization fully implemented. Users must authenticate to register or manage events. |
+|           | Organizers can view detailed event registration reports. |
+|           | Attendees can view, modify, or cancel their event registrations. |
+|     4     | Application runs on different operating systems. |
+|           | Installation process documented and tested. |
+|           | Post-launch support and final security checks completed. |
 
 ---
 
