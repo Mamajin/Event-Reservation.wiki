@@ -15,4 +15,29 @@ Why now? After COVID-19 live holding live events has become the norm again. Even
 
 ## Stakeholders
 
+| Stakeholder | Major Interest | Value|
+|:---------|:------------------:|:------|
+|  Event holders   | Efficiently manage, promote, and track their events across various platforms from one tool.|Reduce time and effort in managing multiple accounts and platforms. Simplify event creation and participant management.       |
+|  Event Participants   | Seamless event discovery and registration, with minimal hassle.          |  Convenient way to discover, register, and participate in events without switching between platforms.     |
+
+
+
+## Vision
+The vision of EventEase is to create a seamless experience for event holders. By integrating with existing applications with new quality of life features that will be introduced through our project. 
+
+EventEase takes away the hassle of going through multiple applications without a unified way to manage all the data. Therefore, event holders can focus more on creating a great experience for the participants and spend less time go through multiple platforms.
+
+
+## Main Features
+1. User Roles: Attendees can browse, view details, and register for events; Organizers can create, manage, and set rules for events; Admins oversee user roles and all events.
+2. Event Creation: Organizers can add events with images, location, descriptions, and additional details.
+3. Participation Rules: Events can have open registration, domain restrictions, or require invitations.
+4. Event Discovery and Registration: Users can view, filter, and register for events, and check registration status and event details.
+5. Sessions within Events: Organizers can create sessions with voting and display results for specialized activities.
+6. Integration with Existing Apps: Events can be integrated with Google Forms, Google Sheets, and other relevant tools for registration, feedback, and data management.
+
+
+## Features Not to Be Implement
+* Authentication will be managed using KU login credentials.
+
 
