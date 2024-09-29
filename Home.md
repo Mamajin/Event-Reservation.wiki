@@ -1,9 +1,9 @@
 # EventEase home page
 
-* [[Project plan]]
+* [[Project Development plan]]
+* [[Vision and Scope]] document
 * [[Requirements]]
 * [[User stories]]
 * [[Iteration plan]]
-* [[Project Development plan]]
 * [[Mock up UI]]
 * [[Vision and Scope]] document
