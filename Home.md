@@ -1,4 +1,3 @@
-# EventEase home page
 Welcome to the EventEase Wiki!
 
 This Wiki contains all the project documents and design details for the **EventEase**, a web application designed to streamline event management for both event holders and participants.
