@@ -15,8 +15,8 @@ Why now? After COVID-19 live holding live events has become the norm again. Even
 
 ## Stakeholders
 
-| Stakeholder | Major Interest | Value|
-|:---------|:------------------:|:------|
+| Stakeholder | Major Interest | Value  |
+|:---------|:------------------:|:------:|
 |  Event holders   | Efficiently manage, promote, and track their events across various platforms from one tool.|Reduce time and effort in managing multiple accounts and platforms. Simplify event creation and participant management.       |
 |  Event Participants   | Seamless event discovery and registration, with minimal hassle.          |  Convenient way to discover, register, and participate in events without switching between platforms.     |
 
