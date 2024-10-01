@@ -45,7 +45,7 @@ Each iteration begins on Monday and ends on Sunday.
 - The GitHub Wiki is used for project documentation.
 - GitHub Projects is used for backlog management, task planning, and iteration tracking.
 - The Visual Studio Code (VS Code) IDE is used for development and testing.
-- The Line mobile app is used for communication and coordination among team members.
+- Discord app is used for communication and coordination among team members.
 
 ### Timeline
 
