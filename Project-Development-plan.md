@@ -7,18 +7,7 @@ This project will produce a web application that organizes events for both event
 
 ## Development Process
 
-Development will follow an iterative process with 4 iterations.
-
-## Project Documents
-
-Project and technical documents are stored in the project's GitHub wiki. Key project documents include:
-
-- [[Project Development Plan]]
-- [[Requirements]]
-- [[Vision and Scope]] statement
-- Additional documents to be added as needed
-
-Tasks and work for each iteration are recorded in a GitHub Project associated with the repository. A GitHub Task Board is created for each iteration. The GitHub issue tracker is used to log defects and other issues.
+Development will follow an iterative process.
 
 ## Workflow
 
@@ -40,7 +29,7 @@ Each iteration begins on Monday and ends on Sunday.
 
 ## Technology and Tools
 
-- The application will be written in Python using the Django web framework.
+- The application will be written in Python using the Django framework for backend and React for frontend.
 - GitHub is used for source code management, issue tracking, and automated testing.
 - The GitHub Wiki is used for project documentation.
 - GitHub Projects is used for backlog management, task planning, and iteration tracking.
@@ -131,3 +120,42 @@ The vision of **EventEase** is to provide a seamless experience for event organi
 | Milestone 3 | Second Beta release with 90% of core functionalities | 2 weeks |
 | Milestone 4 | Final release with all planned features and user profiles | 2 weeks |
 | Milestone 5 | Post-launch support and feature enhancements based on user feedback | 1 week |
+
+---
+
+## Additional Elements
+
+### Timeline for Implementing Major Features
+- Detailed timeline provided in the **Timeline** section.
+
+### Planned Finish Date
+- The project is planned to be finished **one week before the final exam**.
+
+### Communication Method
+- Team communication will be conducted via **Discord**.
+
+### Meeting Schedule
+- The team will meet **three times per week**.
+
+### Location of Work Products
+- Work products will be stored in **GitHub**.
+
+### Management of Code and Work Products
+- Code and work products will be managed using **GitHub Flow** and the **GitHub Issue Tracker**.
+
+### Maintaining and Verifying Product Quality
+- Quality will be maintained through:
+  - Code reviews
+  - Automated testing
+  - User testing
+
+### Tools Used
+- Tools include **GitHub, Visual Studio Code,** and **Discord**.
+
+### Technologies and Frameworks Used
+- Technologies include **Django** for the backend and **React** for the frontend.
+
+### Roles and Responsibilities
+- **Frontend**: Sunthorn Kompita
+- **Full Stack**: Pasit
+- **Backend**: Napoldej Passornratchakul, Phantawat Lueangsiriwattana
