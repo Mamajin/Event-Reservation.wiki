@@ -38,22 +38,22 @@ Each iteration begins on Monday and ends on Sunday.
 
 ### Timeline
 
-|   Week    | Major Work and Features |
+|   Period    | Major Work and Features |
 |:---------:|-------------------------|
-|     1     | Implement basic user roles: attendee, organizer, and admin. |
+|     7 -  13 Oct.    | Implement basic user roles: attendee, organizer, and admin. |
 |           | Create event creation functionality for organizers, allowing them to add event details. |
 |           | Allow attendees to browse and register for events. |
 |           | Display a list of upcoming events and allow filtering by date and location. |
-|     2     | Apply page styling using CSS and integrate a responsive design for all platforms. |
+|     14 - 20 Oct.    | Apply page styling using CSS and integrate a responsive design for all platforms. |
 |           | Separate sensitive configuration data from source code using environment variables. |
 |           | Implement sessions within events, where organizers can create sub-events with voting options. |
 |           | Integration of Google Forms and Google Sheets for managing registration and feedback. |
 |           | Begin writing unit tests for event management functionalities. |
-|     3     | Implement authentication and authorization features (login, register, and role-based access control). |
+|     21 - 27 Oct.     | Implement authentication and authorization features (login, register, and role-based access control). |
 |           | Attendees can view and manage their event registrations and feedback submissions. |
 |           | Organizers can manage event participants and see reports. |
 |           | Continue improving navigation between events and sub-events. |
-|     4     | Add data fixtures to initialize users, events, and sessions. |
+|     28 Oct. - 3 Nov.      | Add data fixtures to initialize users, events, and sessions. |
 |           | Ensure the application is runnable on different operating systems (Windows, Mac, Linux). |
 |           | Create and test installation instructions. |
 |           | Review, refactor, and document all code. Ensure compliance with security standards. |
