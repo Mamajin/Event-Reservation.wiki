@@ -5,6 +5,7 @@
 - [Requirements](Requirements)
 - [Project Development Plan](Project%20Development%20Plan)
 - [User Stories](User%20Stories)
+- [Domain Model](Domain%20Model)
 - [Mock-Up UI](Mock-Up%20UI)
 - [Style Guide](Style%20Guide)
 ## Iteration Plans
