@@ -157,5 +157,5 @@ The vision of **EventEase** is to provide a seamless experience for event organi
 
 ### Roles and Responsibilities
 - **Frontend**: Sunthorn Kompita
-- **Full Stack**: Pasit
+- **Full Stack**: Phasit Ruangmak
 - **Backend**: Napoldej Passornratchakul, Phantawat Lueangsiriwattana
