@@ -6,6 +6,7 @@ This Wiki contains all the project documents and design details for the **EventE
 - [[Requirements]]
 - [[Project Development Plan]]
 - [[User Stories]]
+- [[Domain Model]]
 - [[Mock-Up UI]]
 - [[Style Guide]]
 ## Links to Iteration Plans
