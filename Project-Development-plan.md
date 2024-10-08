@@ -40,11 +40,12 @@ Each iteration begins on Monday and ends on Sunday.
 
 |   Period    | Major Work and Features |
 |:---------:|-------------------------|
-|     7 -  13 Oct.    | Implement basic user roles: attendee, organizer, and admin. |
+|     7 -  13 Oct.    | Implement basic user roles: attendee and organizer. |
 |           | Create event creation functionality for organizers, allowing them to add event details. |
 |           | Allow attendees to browse and register for events. |
 |           | Display a list of upcoming events and allow filtering by date and location. |
 |     14 - 20 Oct.    | Apply page styling using CSS and integrate a responsive design for all platforms. |
+|           | Implement user role: attendee |
 |           | Separate sensitive configuration data from source code using environment variables. |
 |           | Implement sessions within events, where organizers can create sub-events with voting options. |
 |           | Integration of Google Forms and Google Sheets for managing registration and feedback. |
