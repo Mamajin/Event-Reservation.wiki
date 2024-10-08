@@ -36,30 +36,36 @@ Each iteration begins on Monday and ends on Sunday.
 - The Visual Studio Code (VS Code) IDE is used for development and testing.
 - Discord app is used for communication and coordination among team members.
 
-### Timeline
+## Timeline
 
 |   Period    | Major Work and Features |
 |:---------:|-------------------------|
-|     7 -  13 Oct.    | Implement basic user roles: attendee and organizer. |
+|     7 - 13 Oct.    | Implement basic user roles: attendee and organizer. |
 |           | Create event creation functionality for organizers, allowing them to add event details. |
 |           | Allow attendees to browse and register for events. |
 |           | Display a list of upcoming events and allow filtering by date and location. |
-|     14 - 20 Oct.    | Apply page styling using CSS and integrate a responsive design for all platforms. |
-|           | Implement user role: attendee |
 |           | Separate sensitive configuration data from source code using environment variables. |
+|     14 - 20 Oct.    | Apply page styling using CSS and integrate a responsive design for all platforms. |
 |           | Implement sessions within events, where organizers can create sub-events with voting options. |
 |           | Integration of Google Forms and Google Sheets for managing registration and feedback. |
-|           | Begin writing unit tests for event management functionalities. |
-|     21 - 27 Oct.     | Implement authentication and authorization features (login, register, and role-based access control). |
-|           | Attendees can view and manage their event registrations and feedback submissions. |
-|           | Organizers can manage event participants and see reports. |
+|           | Implement unit tests for event management functionalities. |
+|     21 - 27 Oct.    | Implement user role: attendee. |
+|           | Implement authentication and authorization features (login, register, and role-based access control). |
 |           | Continue improving navigation between events and sub-events. |
-|     28 Oct. - 3 Nov.      | Add data fixtures to initialize users, events, and sessions. |
+|           | Attendees can view and manage their event registrations and feedback submissions. |
+|     28 Oct. - 3 Nov.  | Organizers can manage event participants and see reports. |
+|           | Implement advanced filtering options for events based on feedback and data analysis. |
+|           | Continue writing and refining unit tests. |
+|           | Begin writing documentation for code and features. |
+|     4 - 10 Nov.      | Add data fixtures to initialize users, events, and sessions. |
 |           | Ensure the application is runnable on different operating systems (Windows, Mac, Linux). |
-|           | Create and test installation instructions. |
-|           | Review, refactor, and document all code. Ensure compliance with security standards. |
+|           | Finalize documentation and installation instructions. |
+|           | Perform a thorough code review, refactor, and apply security best practices. |
+|     11 - 17 Nov.     | Conduct final testing for all features. |
+|           | Fix bugs and optimize performance. |
+|           | Prepare the application for deployment and handle final deployment tasks. |
 
-### Milestones
+## Milestones
 
 | Iteration | Milestone |
 |:---------:|-----------|
