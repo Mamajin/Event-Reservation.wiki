@@ -1,10 +1,10 @@
-# Python Coding Style Guide
+## Coding Style Guide
 
-This document outlines the coding conventions and best practices for this Python project. Adherence to this guide will ensure the code is readable, maintainable, and consistent.
+This document outlines the coding conventions and best practices for our projects using Django for the backend and React for the frontend. Adherence to this guide will ensure that the code is readable, maintainable, and consistent across both technologies.
 
 ---
-
-## 1. Code Structure
+## 1. Backend (Django)
+### 1.1 Code Structure
 
 - Organize the code into modules and packages.
 - Keep each file focused on a single module or logical unit.
@@ -16,7 +16,7 @@ from .models import User, Poll
 from .views import poll_results
 ```
 
-## 2. Naming Conventions
+### 1.2 Naming Conventions
 
 - **Variables**: Use descriptive names and snake_case.
 - **Functions**: Use snake_case for function names.
@@ -30,7 +30,7 @@ class PollManager:
     ...
 ```
 
-## 3. Imports
+### 1.3 Imports
 
 - Use absolute imports, unless working within the same module where relative imports are more concise.
 - Group imports into three sections: standard library, third-party packages, and local modules. Each section should be separated by a blank line.
@@ -48,7 +48,7 @@ from .models import User, Poll
 
 - Avoid wildcard (`*`) imports.
 
-## 4. Code Layout
+### 1.4 Code Layout
 
 - **Indentation**: Use 4 spaces per indentation level. Do not use tabs.
 - **Line length**: Limit all lines to a maximum of 79 characters.
@@ -65,7 +65,7 @@ def my_function(param1, param2):
     return result
 ```
 
-## 5. Docstrings and Comments
+### 1.5 Docstrings and Comments
 
 - Use **docstrings** to document all public modules, functions, classes, and methods. Use triple double-quotes (`"""`).
 - **Comments**: Use inline comments to explain the purpose of non-obvious code.
@@ -85,7 +85,7 @@ def calculate_area(radius):
     return 3.14 * radius ** 2
 ```
 
-## 6. Type Hinting
+### 1.6 Type Hinting
 
 - Use type hints for function signatures and variables to make code easier to understand and maintain.
 
@@ -94,7 +94,7 @@ def add(x: int, y: int) -> int:
     return x + y
 ```
 
-## 7. Error Handling
+### 1.7 Error Handling
 
 - Use exceptions judiciously. Catch only specific exceptions (not `Exception` or `BaseException`).
 - Avoid using exceptions for control flow.
@@ -107,7 +107,7 @@ except ValueError:
     print("Invalid input: Please enter a number.")
 ```
 
-## 8. Logging
+### 1.8 Logging
 
 - Use the `logging` module for logging. Do not use `print()` for debugging.
 - Set up loggers at the module level. Make sure to log at appropriate levels (`DEBUG`, `INFO`, `WARNING`, `ERROR`, `CRITICAL`).
@@ -122,7 +122,7 @@ def process_data(data):
     ...
 ```
 
-## 9. Testing
+### 1.9 Testing
 
 - Write unit tests for all major functionality.
 - Use descriptive names for test functions.
@@ -138,7 +138,7 @@ class TestMathOperations(unittest.TestCase):
         self.assertEqual(add(1, 2), 3)
 ```
 
-## 10. Linting
+### 1.10 Linting
 
 - Use `flake8` to check for PEP8 compliance and ensure code quality.
 - Run the linter before committing code.
@@ -147,7 +147,7 @@ class TestMathOperations(unittest.TestCase):
 $ flake8 .
 ```
 
-## 11. Version Control
+### 1.11 Version Control
 
 - Commit code frequently with descriptive messages.
 - Follow branch naming conventions (e.g., `feature/feature-name`, `bugfix/bug-name`).
@@ -159,8 +159,120 @@ $ git commit -m "Implement authentication and user login system"
 ```
 
 ---
+## 2. Frontend (React)
 
-Adhering to these guidelines will help us maintain high-quality, consistent, and maintainable code across the project. Happy coding!
+### 2.1 File Structure
+
+- Organize components, pages, and styles logically.
+```bash
+src/
+├── assets/
+├── components/
+│   ├── Header.jsx
+│   ├── Footer.jsx
+│   ├── Button.jsx
+├── pages/
+│   ├── HomePage.jsx
+│   ├── LoginPage.jsx
+├── styles/
+│   ├── global.css
+├── App.jsx
+└── index.js
 ```
 
-This Markdown guide covers Python coding best practices, including naming conventions, layout, imports, error handling, and more. You can adjust it to suit any specific project needs!
+### 2.2 Component Naming
+
+- Use PascalCase for component filenames and their respective component names.
+  - Example: EventCard.jsx for a component named EventCard.
+
+### 2.3 Component Structure
+
+- Organize components in a clear structure:
+```bash
+import React from 'react';
+
+const MyComponent = () => {
+    // State and hooks here
+
+    return (
+        <div className="my-class">
+            {/* JSX goes here */}
+        </div>
+    );
+};
+
+export default MyComponent;
+```
+
+### 2.4 Tailwind CSS
+- Use Tailwind classes for styling. Avoid adding custom CSS unless necessary.
+- Use utility-first approach: apply multiple utility classes directly in JSX.
+- Group Tailwind classes logically, e.g., layout, typography, colors:
+```bash
+<div className="flex items-center justify-between p-4 bg-gray-100 text-gray-800">
+    <h1 className="text-lg font-bold">Title</h1>
+    <button className="px-4 py-2 bg-blue-500 text-white rounded">Click Me</button>
+</div>
+```
+
+### 2.5 Prop Types and Default Props
+- Use PropTypes for type-checking (optional, but recommended for clarity).
+```bash
+import PropTypes from 'prop-types';
+
+const MyComponent = ({ title, onClick }) => {
+    return (
+        <button onClick={onClick} className="bg-blue-500 text-white">
+            {title}
+        </button>
+    );
+};
+
+MyComponent.propTypes = {
+    title: PropTypes.string.isRequired,
+    onClick: PropTypes.func.isRequired,
+};
+```
+
+### 2.6 Hooks and State Management
+
+- Use hooks (useState, useEffect, etc.) at the top of your functional components.
+- Organize state management and effects clearly.
+```bash
+const MyComponent = () => {
+    const [count, setCount] = useState(0);
+
+    useEffect(() => {
+        // Side effects here
+    }, [count]);
+
+    return <div>{count}</div>;
+};
+```
+
+### 2.7 Event Handlers
+- Name event handlers with the handle prefix.
+```bash
+const handleClick = () => {
+    // Handle click event
+};
+```
+
+### 2.8 Comments and Documentation
+
+- Use comments to explain complex logic but avoid over-commenting.
+
+### 2.9 Version Control
+
+- Use meaningful commit messages.
+- Follow a branching strategy (e.g., feature branches, main branch for production).
+
+---
+
+## Final Reminders
+
+- Review and Update: Regularly review and update this guide to reflect new best practices or tools that may emerge as we continue to grow and evolve in our development practices.
+- Ask Questions: If you have questions or need clarification on any of the guidelines, don’t hesitate to ask fellow team members or refer to official documentation for Django and React.
+- Continuous Improvement: Strive for continuous improvement in your coding practices. Share feedback and suggestions to enhance this guide for the benefit of the entire team.
+
+Thank you for your commitment to writing high-quality code!
