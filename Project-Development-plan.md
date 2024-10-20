@@ -44,19 +44,20 @@ Each iteration begins on Monday and ends on Sunday.
 |           | Create event creation functionality for organizers, allowing them to add event details. |
 |           | Allow attendees to browse and register for events. |
 |           | Display a list of upcoming events and allow filtering by date and location. |
+|           | Begin writing documentation for code and features. |
 |           | Separate sensitive configuration data from source code using environment variables. |
 |     14 - 20 Oct.    | Apply page styling using CSS and integrate a responsive design for all platforms. |
+|           | Implement user role: attendee. |
 |           | Implement sessions within events, where organizers can create sub-events with voting options. |
-|           | Integration of Google Forms and Google Sheets for managing registration and feedback. |
 |           | Implement unit tests for event management functionalities. |
-|     21 - 27 Oct.    | Implement user role: attendee. |
-|           | Implement authentication and authorization features (login, register, and role-based access control). |
+|     21 - 27 Oct.      | Implement authentication and authorization features (login, register, and role-based access control). |
 |           | Continue improving navigation between events and sub-events. |
 |           | Attendees can view and manage their event registrations and feedback submissions. |
+|           | Refine documentation for code and features. |
 |     28 Oct. - 3 Nov.  | Organizers can manage event participants and see reports. |
 |           | Implement advanced filtering options for events based on feedback and data analysis. |
 |           | Continue writing and refining unit tests. |
-|           | Begin writing documentation for code and features. |
+|           | Integration of Google Forms and Google Sheets for managing registration and feedback. |
 |     4 - 10 Nov.      | Add data fixtures to initialize users, events, and sessions. |
 |           | Ensure the application is runnable on different operating systems (Windows, Mac, Linux). |
 |           | Finalize documentation and installation instructions. |
