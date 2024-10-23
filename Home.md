@@ -1,4 +1,4 @@
-Welcome to the EventEase Wiki!
+## Welcome to the **EventEase** Wiki!
 
 This Wiki contains all the project documents and design details for the **EventEase**, a web application designed to streamline event management for both event holders and participants.
 ## Documents
@@ -9,6 +9,7 @@ This Wiki contains all the project documents and design details for the **EventE
 - [[Domain Model]]
 - [[Mock-Up UI]]
 - [[Style Guide]]
+- [[API Documentation]]
 ## Links to Iteration Plans
 - Iteration 1 [Plan](Iteration%201%20Plan) and [Task Board](https://github.com/users/Mamajin/projects/5/views/4)
 - Iteration 2 [Plan](Iteration%202%20Plan) and [Task Board](https://github.com/users/Mamajin/projects/5/views/5)
