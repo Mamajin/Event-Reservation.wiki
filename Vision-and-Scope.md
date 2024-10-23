@@ -1,4 +1,3 @@
-# Vision and Scope
 Author: Phasit Ruangmak, Phantawat Lueangsiriwattana, Napoldej Passornratchakul, Sunthorn Kompita
 
 Revised: 16 Sep 2024
