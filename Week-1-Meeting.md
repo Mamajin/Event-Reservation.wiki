@@ -1,20 +1,20 @@
 **Retrospect Meeting Week 1**
 -
-1. What went well
+1. **What went well**
     - None yet
-2. What went wrong
+2. **What went wrong**
     - Slow frontend page build speed
     - Poor workflow
     - Bad Action Card separation
-3. What can be improved
+3. **What can be improved**
     - Get more motivation on working
     - Manage workflow better
     - Create More Action cards with focus on breaking down the tasks
     - Have one day to test project code of the current progress
     - Finish iteration 1 Cards to follow up
-4. New Ideas or Experiments
+4. **New Ideas or Experiments**
     - Change from REST-framework to Django-ninja
-5. Action items for next sprint
+5. **Action items for next sprint**
     - Create a create-event page
     - Accepted Event Page
     - Account Info
@@ -30,6 +30,8 @@
     - An authenticated users can view events.
     - An authenticated users can provide feedback on event
 
-Other:
+**Other**
+
     - Might need to move some item from week 2 or 3 (switch things up according to time limit)
+
     - Auth user can view event
