@@ -32,7 +32,7 @@
     - Allow users to provide feedback on events for future improvements.  
     - Improve the homepage design to make it more user-friendly and visually appealing.
     
-### Others
+### Other
 
     - Page:
        - Event Detail
