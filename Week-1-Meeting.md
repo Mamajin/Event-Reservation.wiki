@@ -30,7 +30,7 @@
     - An authenticated users can view events.
     - An authenticated users can provide feedback on event
 
-**Other**
+### Other
 
     - Might need to move some item from week 2 or 3 (switch things up according to time limit)
 
