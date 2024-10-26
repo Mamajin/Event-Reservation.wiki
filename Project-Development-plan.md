@@ -164,6 +164,5 @@ The vision of **EventEase** is to provide a seamless experience for event organi
 - Technologies include **Django** for the backend and **React** for the frontend.
 
 ### Roles and Responsibilities
-- **Frontend**: Sunthorn Kompita
-- **Full Stack**: Phasit Ruangmak
+- **Frontend**: Sunthorn Kompita, Phasit Ruangmak
 - **Backend**: Napoldej Passornratchakul, Phantawat Lueangsiriwattana
