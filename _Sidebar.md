@@ -9,6 +9,7 @@
 - [[Mock-Up UI]]
 - [[Style Guide]]
 - [[API Documentation]]
+- [[Branch Naming Convention]]
 ## Iteration Plans
 - Iteration 1 [Plan](Iteration%201%20Plan) and [Task Board](https://github.com/users/Mamajin/projects/5/views/4)
 - Iteration 2 [Plan](Iteration%202%20Plan) and [Task Board](https://github.com/users/Mamajin/projects/5/views/5)
