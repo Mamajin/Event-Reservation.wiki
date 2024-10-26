@@ -19,7 +19,9 @@ The primary goal of Iteration 3 is to strengthen the functionality and user expe
    - Allow users to apply for events they are interested in attending.
 7. **Continuous Integration Setup**
    - Establish GitHub Actions for automated testing to streamline the development process.
-8. **Documentation Updates**
+8. **Additional non-functional pages**
+   - Add pages for additional developer and legal information
+9. **Documentation Updates**
    - Revise the README file to reflect recent changes and include comprehensive API documentation for developers.
 
 ### Milestones
@@ -43,7 +45,9 @@ The primary goal of Iteration 3 is to strengthen the functionality and user expe
    - Implement functionality for users to apply for events.
 7. **Continuous Integration Setup**
    - Successfully configure GitHub Actions for automated testing workflows.
-8. **Project Documentation**
+8. **Additional non-functional pages**
+   - Pages located on the Footer components shows information
+9. **Project Documentation**
    - Update the README file to include setup instructions and recent changes.
 
 ### Acceptance Criteria
@@ -53,4 +57,5 @@ The primary goal of Iteration 3 is to strengthen the functionality and user expe
 - Test coverage achieves a minimum of 80% across all components (both frontend and backend), with all tests passing successfully.
 - Organizers can create, edit, and delete event sessions without issues.
 - GitHub Actions are configured and functioning correctly, executing tests on code changes.
+- Additional Pages shows information
 - The README file is comprehensive, reflecting the current project state and providing clear setup instructions.
