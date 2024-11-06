@@ -1,5 +1,5 @@
 **Retrospect Meeting Week 3**
-
+-
 1. **Sprint Recap**
     - **Frontend**:
         - Designed a distinct layout for the Event Detail page to differentiate it from the Event Card view.
