@@ -5,7 +5,7 @@
 
 2. **Event Registration**
    - Attendees can browse, filter, and register for events.
-   - Support for open registration, domain restrictions, or invitation-only events.
+   - Support for open registration and domain restrictions.
 
 3. **Session Management**
    - Organizers can create sessions within events with voting features.
