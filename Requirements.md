@@ -16,8 +16,7 @@
 5. **Notifications**
    - Automated notifications for event updates and reminders.
 
-6. **Integration with Existing Tools**
-   - Ability to integrate with Google Forms, Google Sheets, etc., for data management.
+
 
 ### Non-Functional Requirements
 1. **Performance**
