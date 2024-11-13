@@ -1,4 +1,4 @@
-# Iteration 5 Plan
+## Iteration 5 Plan
 
 ## Goals
 The main objective for Iteration 5 is to implement the admin user role and improve the admin functionalities. We also aim to enhance the user experience by revamping the Account Info page, allowing organizers to edit their pages, adding email verification and notification features, and refining the event interaction features like bookmarks and likes.
