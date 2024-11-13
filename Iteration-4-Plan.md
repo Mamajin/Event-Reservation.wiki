@@ -1,4 +1,4 @@
-# Iteration 4 Plan
+## Iteration 4 Plan
 
 ## Goals
 The main objective for Iteration 4 is to enhance customization options for both users and organizers in the Event Reservation System. This iteration will also focus on integrating Google authentication, expanding event details with tags, filters, and attributes, and refining user profile customization.
