@@ -1,5 +1,3 @@
-## Iteration 3 Plan
-
 ### Goals
 The primary goal of Iteration 3 is to strengthen the functionality and user experience of the Event Reservation System. This includes implementing robust testing mechanisms, enhancing accessibility, managing event sessions, and ensuring comprehensive documentation for the API and project setup.
 
