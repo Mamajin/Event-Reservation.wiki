@@ -1,5 +1,3 @@
-# Iteration 6 Plan
-
 ## Goals
 The primary objective for Iteration 5 is to enhance user engagement and improve the overall functionality of the platform. This includes implementing bookmark and like functionalities across both the backend and frontend, developing a virtual ticketing feature, and creating a "My Tickets" page for users. Additionally, we aim to add share buttons for events, edit capabilities for like and bookmark statuses, and continue code refactoring to streamline the codebase.
 
