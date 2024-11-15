@@ -17,6 +17,7 @@ This Wiki contains all the project documents and design details for the **EventE
 - Iteration 3 [Plan](Iteration%203%20Plan) and [Task Board](https://github.com/users/Mamajin/projects/5/views/6)
 - Iteration 4 [Plan](Iteration%204%20Plan) and [Task Board](https://github.com/users/Mamajin/projects/5/views/7)
 - Iteration 5 [Plan](Iteration%205%20Plan) and [Task Board](https://github.com/users/Mamajin/projects/5/views/8)
+- Iteration 6 [Plan](Iteration%206%20Plan) and [Task Board](https://github.com/users/Mamajin/projects/5/views/9)
 ## Retrospective Meetings
 - [[Week-1 Meeting]]
 - [[Week-2 Meeting]]
