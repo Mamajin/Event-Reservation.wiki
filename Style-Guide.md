@@ -138,16 +138,7 @@ class TestMathOperations(unittest.TestCase):
         self.assertEqual(add(1, 2), 3)
 ```
 
-### 1.10 Linting
-
-- Use `flake8` to check for PEP8 compliance and ensure code quality.
-- Run the linter before committing code.
-
-```bash
-$ flake8 .
-```
-
-### 1.11 Version Control
+### 1.10 Version Control
 
 - Commit code frequently with descriptive messages.
 - Follow branch naming conventions (e.g., `feature/feature-name`, `bugfix/bug-name`).
