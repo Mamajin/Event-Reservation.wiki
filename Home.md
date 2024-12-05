@@ -11,6 +11,9 @@ This Wiki contains all the project documents and design details for the **EventE
 - [[Style Guide]]
 - [[API Documentation]]
 - [[Branch Naming Convention]]
+- [Presentation Slides (Canva)](https://www.canva.com/design/DAGUvitibW8/fIgKJSdtbkWnXLs_dqBGPg/edit?utm_content=DAGUvitibW8&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+- [Presentation Slides (Google Slides)](https://docs.google.com/presentation/d/1MXaduzuBdvtl-bL-g2l6vG4GN4Y-k6V-/edit?usp=sharing&ouid=115200856659270648107&rtpof=true&sd=true)
+- [Presentation Slides (Google Slides)]()
 ## Links to Iteration Plans
 - Iteration 1 [Plan](Iteration%201%20Plan) and [Task Board](https://github.com/users/Mamajin/projects/5/views/4)
 - Iteration 2 [Plan](Iteration%202%20Plan) and [Task Board](https://github.com/users/Mamajin/projects/5/views/5)
